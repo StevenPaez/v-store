@@ -66,6 +66,10 @@ async function handleLogout() {
             class="flex-1 sm:flex-none bg-blue-100 text-blue-700 px-3 py-2 rounded text-sm hover:bg-blue-200 dark:bg-blue-900/50 dark:text-blue-300 dark:hover:bg-blue-900">
             Gastos
           </button>
+          <button @click="router.push({ name: 'spare-parts', params: { id: v.id } })"
+            class="flex-1 sm:flex-none bg-emerald-100 text-emerald-700 px-3 py-2 rounded text-sm hover:bg-emerald-200 dark:bg-emerald-900/50 dark:text-emerald-300 dark:hover:bg-emerald-900">
+            Repuestos
+          </button>
           <button @click="router.push({ name: 'vehicles.edit', params: { id: v.id } })"
             class="flex-1 sm:flex-none bg-yellow-100 text-yellow-700 px-3 py-2 rounded text-sm hover:bg-yellow-200 dark:bg-yellow-900/50 dark:text-yellow-300 dark:hover:bg-yellow-900">
             Editar

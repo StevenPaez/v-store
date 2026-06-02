@@ -3,6 +3,7 @@
 use App\Http\Controllers\Auth\AuthenticatedSessionController;
 use App\Http\Controllers\Auth\RegisteredUserController;
 use App\Http\Controllers\ExpenseController;
+use App\Http\Controllers\SparePartController;
 use App\Http\Controllers\VehicleController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
@@ -34,4 +35,6 @@ Route::middleware(['auth:sanctum'])->group(function () {
     Route::apiResource('vehicles', VehicleController::class);
 
     Route::apiResource('vehicles.expenses', ExpenseController::class)->scoped();
+
+    Route::apiResource('vehicles.spare-parts', SparePartController::class)->scoped();
 });

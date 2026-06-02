@@ -5,6 +5,8 @@ import VehiclesView from '../views/VehiclesView.vue'
 import VehicleFormView from '../views/VehicleFormView.vue'
 import ExpensesView from '../views/ExpensesView.vue'
 import ExpenseFormView from '../views/ExpenseFormView.vue'
+import SparePartsView from '../views/SparePartsView.vue'
+import SparePartFormView from '../views/SparePartFormView.vue'
 
 import { useAuthStore } from '../stores/auth'
 
@@ -17,6 +19,9 @@ const routes = [
   { path: '/vehicles/:id', name: 'expenses', component: ExpensesView, meta: { auth: true } },
   { path: '/vehicles/:vehicleId/expenses/create', name: 'expenses.create', component: ExpenseFormView, meta: { auth: true } },
   { path: '/vehicles/:vehicleId/expenses/:id/edit', name: 'expenses.edit', component: ExpenseFormView, meta: { auth: true } },
+  { path: '/vehicles/:id/spare-parts', name: 'spare-parts', component: SparePartsView, meta: { auth: true } },
+  { path: '/vehicles/:vehicleId/spare-parts/create', name: 'spare-parts.create', component: SparePartFormView, meta: { auth: true } },
+  { path: '/vehicles/:vehicleId/spare-parts/:id/edit', name: 'spare-parts.edit', component: SparePartFormView, meta: { auth: true } },
 ]
 
 const router = createRouter({

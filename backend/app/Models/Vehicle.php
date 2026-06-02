@@ -44,6 +44,11 @@ class Vehicle extends Model
         return $this->hasMany(Expense::class);
     }
 
+    public function spareParts()
+    {
+        return $this->hasMany(SparePart::class);
+    }
+
     public function getActivitylogOptions(): LogOptions
     {
         return LogOptions::defaults()
