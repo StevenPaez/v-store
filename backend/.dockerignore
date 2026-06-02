@@ -1,0 +1,10 @@
+.git
+.gitignore
+.vscode
+node_modules
+vendor
+bootstrap/cache/*
+docker-compose.yml
+.env
+.env.example
+*.md
